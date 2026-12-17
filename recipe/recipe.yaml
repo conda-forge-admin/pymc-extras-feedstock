@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pymc-extras
-  version: "0.17.0"
+  version: "0.18.0"
   python_min: '3.12'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pymc_extras-${{ version }}.tar.gz
-  sha256: 33a81970a1587c35e2962d06870b6b45928ffb484e2e074eb3e8c7e66e99d61d
+  sha256: 5ff2cdc5c69cc54bc72eb4e91286c9d17a299a73c08cdfb475bc4a0606382814
 
 build:
   number: 0
